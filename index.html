@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CodeBanda</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a>
+    <a href="contact.html">Контакт</a>
+  </header>
+  <main class="wrap">
+    
+    <div id="step1" class="form-step">
+      <h2>Личные данные</h2>
+      <form>
+        <label for="name">Имя:</label>
+        <input type="text" id="name" name="name" required>
+        <button type="button" class="prev-step">Назад</button><button type="button" class="next-step">Далее</button>
+      </form>
+    </div>
+    <div id="step2" class="form-step" style="display:none;">
+      <h2>Параметры заказа</h2>
+      <form>
+        <label for="order">Заказ:</label>
+        <input type="text" id="order" name="order" required>
+        <button type="button" class="prev-step">Назад</button>
+<button type="button" class="next-step">Далее</button>
+      </form>
+    </div>
+    <div id="step3" class="form-step" style="display:none;">
+      <h2>Подтверждение и отправка</h2>
+      <p>Проверьте введенные данные и подтвердите отправку.</p>
+      <button type="button" class="prev-step">Назад</button>
+<button type="button" class="submit-form">Отправить</button>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
